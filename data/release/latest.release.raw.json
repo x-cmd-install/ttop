@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 599216,
       "digest": "sha256:88a5cd765769abed0780ed52bc4ded427382fa5f62c1dae407d612bb684721fe",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-15T20:37:28Z",
       "updated_at": "2026-12-15T20:37:29Z",
       "browser_download_url": "https://github.com/inv2004/ttop/releases/download/v1.8.1/ttop"
