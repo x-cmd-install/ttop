@@ -1,20 +1,23 @@
-- repo: nix_stable_25_11
+- repo: terra_rawhide
   srcname: ttop
-  visiblename: ttop
-  version: 1.5.7
-  origversion: null
-  status: outdated
-  summary: Top-like system monitoring tool
+  binname: ttop-debugsource
+  visiblename: ttop-debugsource
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package ttop
   maintainers:
-    - sikmir@disroot.org
+    - owen@fyralabs.com
   licenses:
     - MIT
+  categories:
+    - Development/Debug
 - repo: aur
   srcname: ttop
   binname: ttop
   visiblename: ttop
-  version: 1.6.2
-  origversion: 1.6.2-1
+  version: 1.8.1
+  origversion: 1.8.1-1
   status: newest
   summary: System monitoring tool with historical data service, triggers and top-like TUI
   maintainers:
@@ -69,6 +72,17 @@
     - sikmir@disroot.org
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: ttop
+  visiblename: ttop
+  version: 1.5.7
+  origversion: null
+  status: outdated
+  summary: Top-like system monitoring tool
+  maintainers:
+    - sikmir@disroot.org
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: ttop
   visiblename: ttop
@@ -80,10 +94,21 @@
     - sikmir@disroot.org
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: ttop
   visiblename: ttop
   version: 1.6.2
+  origversion: null
+  status: outdated
+  summary: Top-like system monitoring tool
+  maintainers:
+    - sikmir@disroot.org
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: ttop
+  visiblename: ttop
+  version: 1.8.1
   origversion: null
   status: newest
   summary: Top-like system monitoring tool
@@ -105,8 +130,8 @@
   srcname: ttop
   binname: ttop
   visiblename: ttop
-  version: 1.6.2
-  origversion: 1.6.2-1.fcrawhide
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
   status: newest
   summary: System monitoring tool with historical data service, triggers and top-like TUI
   maintainers:
@@ -119,8 +144,8 @@
   srcname: ttop
   binname: ttop
   visiblename: ttop
-  version: 1.6.2
-  origversion: 1.6.2-1.fcrawhide
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
   status: newest
   summary: System monitoring tool with historical data service, triggers and top-like TUI
   maintainers:
@@ -133,8 +158,8 @@
   srcname: ttop
   binname: ttop-debuginfo
   visiblename: ttop-debuginfo
-  version: 1.6.2
-  origversion: 1.6.2-1.fcrawhide
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
   status: newest
   summary: Debug information for package ttop
   maintainers:
@@ -147,8 +172,8 @@
   srcname: ttop
   binname: ttop-debuginfo
   visiblename: ttop-debuginfo
-  version: 1.6.2
-  origversion: 1.6.2-1.fcrawhide
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
   status: newest
   summary: Debug information for package ttop
   maintainers:
@@ -161,22 +186,8 @@
   srcname: ttop
   binname: ttop-debugsource
   visiblename: ttop-debugsource
-  version: 1.6.2
-  origversion: 1.6.2-1.fcrawhide
-  status: newest
-  summary: Debug sources for package ttop
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: ttop
-  binname: ttop-debugsource
-  visiblename: ttop-debugsource
-  version: 1.6.2
-  origversion: 1.6.2-1.fcrawhide
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
   status: newest
   summary: Debug sources for package ttop
   maintainers:
