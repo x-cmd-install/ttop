@@ -45,12 +45,12 @@ Total: **1,837** lines of code across **14** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-21 | 2 | 0 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-21 | 2 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-23 | 3 | 0 | 0 | 0 | 0 | 4 |
-| 360d | 2025-12-25 | 4 | 1 | 1 | 1 | 3 | 7 |
-| last720d | 2024-12-30 | 8 | 1 | 1 | 4 | 4 | 18 |
+| 30d | 2026-11-21 | 2 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-22 | 2 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-22 | 2 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-24 | 3 | 0 | 0 | 0 | 0 | 4 |
+| 360d | 2025-12-26 | 4 | 1 | 1 | 1 | 3 | 7 |
+| last720d | 2024-12-31 | 8 | 1 | 1 | 4 | 4 | 18 |
 
 ## Release assets
 
@@ -58,14 +58,6 @@ Total: **1,837** lines of code across **14** files in the top 5 languages.
 |-------|-----:|--------|
 | [ttop](https://github.com/inv2004/ttop/releases/download/v1.8.1/ttop) | 585.2 KiB | `other` |
 | [ttop-debug](https://github.com/inv2004/ttop/releases/download/v1.8.1/ttop-debug) | 2.0 MiB | `other` |
-
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/ttop). **8** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.8.1` | ✅ latest |
 
 ## Improve this data
 
@@ -76,4 +68,4 @@ Install metadata for ttop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:05:11Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:47:22Z._
