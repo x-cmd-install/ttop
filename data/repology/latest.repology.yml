@@ -1,17 +1,3 @@
-- repo: terra_rawhide
-  srcname: ttop
-  binname: ttop-debugsource
-  visiblename: ttop-debugsource
-  version: 1.8.1
-  origversion: 1.8.1-1.fcrawhide
-  status: newest
-  summary: Debug sources for package ttop
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
 - repo: aur
   srcname: ttop
   binname: ttop
@@ -196,3 +182,41 @@
     - MIT
   categories:
     - Development/Debug
+- repo: terra_rawhide
+  srcname: ttop
+  binname: ttop-debugsource
+  visiblename: ttop-debugsource
+  version: 1.8.1
+  origversion: 1.8.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package ttop
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: vaur
+  srcname: ttop
+  binname: ttop
+  visiblename: ttop
+  version: 1.6.2
+  origversion: 1.6.2-1
+  status: outdated
+  summary: System monitoring tool with historical data service, triggers and top-like TUI
+  maintainers:
+    - inv2004@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: ttop-bin
+  binname: ttop-bin
+  visiblename: ttop-bin
+  version: 1.5.6
+  origversion: 1.5.6-1
+  status: outdated
+  summary: System monitoring tool with historical data service, triggers and top-like TUI (binary release)
+  maintainers:
+    - begin-theadventu@aur
+  licenses:
+    - MIT
